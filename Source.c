@@ -32,7 +32,7 @@ void main()
 
  void main()
  {
- 	int v1, v2, v3;
+ 	int v10, v20, v30;
  	int max;
 
     SetConsoleCP(1251);
