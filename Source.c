@@ -51,12 +51,12 @@ void main()
  	printf("max = %d", max);
  }
 //2.1.3 
-//#include <stdio.h>
-// #include <Windows.h>
-//
-//void main()
-//{
-//	int t;
+#include <stdio.h>
+ #include <Windows.h>
+
+void main()
+{
+	int t;
 // 
 // 	SetConsoleCP(1251);
 //	SetConsoleOutputCP(1251);
